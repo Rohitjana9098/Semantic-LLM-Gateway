@@ -1,9 +1,17 @@
-@"
-.venv/
+# Secrets & environment
 .env
+.venv/
+venv/
 __pycache__/
 *.pyc
-chroma_data/
+
+# Local databases & caches
+chroma_db/
+gateway_metrics.db
 *.db
+*.sqlite3
+
+# OS / IDE files
+.vscode/
 .DS_Store
-"@ | Out-File -FilePath .gitignore -Encoding utf8
+Thumbs.db
